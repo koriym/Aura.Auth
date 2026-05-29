@@ -32,11 +32,10 @@
             }
         }
     },
-
     "minimum-stability": "stable",
     "require-dev": {
         "acclimate/container": "^2",
-        "phpunit/phpunit": "~8",
+        "phpunit/phpunit": "^8.5 || ^9.6 || ^10.5 || ^11.5",
         "vimeo/psalm": "~v4.15"
     },
     "autoload-dev": {
